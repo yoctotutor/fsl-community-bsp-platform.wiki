@@ -1,3 +1,5 @@
+
+***
 # CORAL DEV I.MX8MQ Yocto setup
 
 ### Install Build dependencies in Ubuntu 18.04
@@ -54,7 +56,9 @@
 
 
 
-
+***
+***
+***
 
 references:
 https://github.com/yoctotutor/fsl-community-bsp-platform/
