@@ -38,7 +38,7 @@
 
 `MACHINE=coral-dev DISTRO=fslc-xwayland source ./setup-environment build`
 
-### Add meta-clang and meta-coral-bsp to bblayers
+### Add meta-clang and meta-coral-bsp to "bblayers.conf"
 
 `echo 'BBLAYERS += "${BSPDIR}/sources/meta-clang"' >> conf/bblayers.conf`
 
