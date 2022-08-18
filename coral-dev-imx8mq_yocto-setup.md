@@ -10,20 +10,27 @@ Requirements:
 4. Install repo utility:
 
 ` mkdir ~/bin`
+
  `curl http://commondatastorage.googleapis.com/git-repo-downloads/repo > ~/bin/repo`
+
  `chmod a+x ~/bin/repo`
 
 5.  Download BSP Source:
 
 `$ PATH=${PATH}:~/bin`
+
 `$ mkdir yoctotutor`
+
 `$ cd yoctotutor`
+
 `$ repo init -u https://github.com/Freescale/fsl-community-bsp-platform -b kirkstone`
+
 `$ repo sync`
 
 6. Clone meta-clang and meta-coral
 
 `git clone https://github.com/kraj/meta-clang.git sources/meta-clang -b kirkstone`
+
 `git clone https://github.com/mirzak/meta-coral.git sources/meta-coral -b kirkstone`
 
 7. Setup Envoirments
@@ -33,6 +40,7 @@ Requirements:
 8. Add meta-clang and meta-coral-bsp to bblayers
 
 `echo 'BBLAYERS += "${BSPDIR}/sources/meta-clang"' >> conf/bblayers.conf`
+
 `echo 'BBLAYERS += "${BSPDIR}/sources/meta-coral/meta-coral-bsp"' >> conf/bblayers.conf`
 
 9. Build yocto
