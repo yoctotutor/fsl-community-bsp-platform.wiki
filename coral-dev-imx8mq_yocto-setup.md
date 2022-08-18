@@ -47,6 +47,15 @@
 `bitbake core-image-base`
 
 
+
+
+
+
+
+
+
+
+
 references:
 https://github.com/yoctotutor/fsl-community-bsp-platform/
 
