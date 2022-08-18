@@ -14,7 +14,7 @@ CORAL DEV I.MX8MQ Yocto setup
 
  `chmod a+x ~/bin/repo`
 
-5.  Download BSP Source:
+### Download BSP Source:
 
 `$ PATH=${PATH}:~/bin`
 
@@ -26,23 +26,23 @@ CORAL DEV I.MX8MQ Yocto setup
 
 `$ repo sync`
 
-6. Clone meta-clang and meta-coral
+### Clone meta-clang and meta-coral
 
 `git clone https://github.com/kraj/meta-clang.git sources/meta-clang -b kirkstone`
 
 `git clone https://github.com/mirzak/meta-coral.git sources/meta-coral -b kirkstone`
 
-7. Setup Envoirments
+### Setup Envoirments
 
 `MACHINE=coral-dev DISTRO=fslc-xwayland source ./setup-environment build`
 
-8. Add meta-clang and meta-coral-bsp to bblayers
+### Add meta-clang and meta-coral-bsp to bblayers
 
 `echo 'BBLAYERS += "${BSPDIR}/sources/meta-clang"' >> conf/bblayers.conf`
 
 `echo 'BBLAYERS += "${BSPDIR}/sources/meta-coral/meta-coral-bsp"' >> conf/bblayers.conf`
 
-9. Build yocto
+### Build yocto
 
 `bitbake core-image-base`
 
