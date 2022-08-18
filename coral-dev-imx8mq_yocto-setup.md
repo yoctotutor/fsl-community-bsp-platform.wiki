@@ -45,8 +45,13 @@
 `echo 'BBLAYERS += "${BSPDIR}/sources/meta-coral/meta-coral-bsp"' >> conf/bblayers.conf`
 
 ### Build yocto
+#### build basic image
 
 `bitbake core-image-base`
+
+#### build multimedia image
+
+`bitbake fsl-image-multimedia-full`
 
 
 
