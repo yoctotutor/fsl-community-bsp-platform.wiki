@@ -24,9 +24,11 @@
 
 `repo sync`
 
-### Clone meta-clang and meta-coral
+### Clone meta-clang 
 
 `git clone https://github.com/kraj/meta-clang.git sources/meta-clang -b kirkstone`
+
+###  Clone meta-coral
 
 `git clone https://github.com/mirzak/meta-coral.git sources/meta-coral -b kirkstone`
 
