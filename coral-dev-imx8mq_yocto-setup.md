@@ -16,15 +16,15 @@ CORAL DEV I.MX8MQ Yocto setup
 
 ### Download BSP Source:
 
-`$ PATH=${PATH}:~/bin`
+`PATH=${PATH}:~/bin`
 
-`$ mkdir yoctotutor`
+`mkdir yoctotutor`
 
-`$ cd yoctotutor`
+`cd yoctotutor`
 
-`$ repo init -u https://github.com/Freescale/fsl-community-bsp-platform -b kirkstone`
+`repo init -u https://github.com/Freescale/fsl-community-bsp-platform -b kirkstone`
 
-`$ repo sync`
+`repo sync`
 
 ### Clone meta-clang and meta-coral
 
